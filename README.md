@@ -1,32 +1,32 @@
 
 <div align="center">
 
-<img src="assets/github-banner.png" width="100%" alt="Shakib Hossain — Business Experience. Developer Mindset." />
+<img src="assets/github-banner.png" width="100%" alt="Shakib Hossain - GitHub Profile Banner" />
 
 # SHAKIB HOSSAIN
 
 ### BUSINESS EXPERIENCE. DEVELOPER MINDSET.
 
-**Aspiring Software Developer · Scholarship Student · Sales & Operations Professional**
+**Aspiring Software Developer | Scholarship Student | Sales & Operations Professional**
 
-From business operations to software development — combining professional experience with a growing passion for technology.
+From business operations to software development — building a new chapter through continuous learning, practical projects and problem-solving.
 
-<p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=187A55&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;C%23+%26+.NET+Learner;SQL+Server+Enthusiast;Exploring+React%2C+Angular+%26+AI;Learning+by+Building+Projects" alt="Typing SVG" />
-</p>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=187A55&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;C%23+%26+.NET+Learner;SQL+Server+%26+Database+Enthusiast;Exploring+React%2C+Angular+%26+AI;Learning+by+Building+Projects" alt="Typing SVG" />
 
 📍 Dhaka, Bangladesh
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=Shakib-Hossain-Builds&label=PROFILE%20VIEWS&color=187A55&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/FOCUS-LEARNING%20%26%20BUILDING-07533F?style=flat" alt="Learning and Building" />
-  <img src="https://img.shields.io/badge/BASED%20IN-DHAKA%2C%20BANGLADESH-D6A64F?style=flat" alt="Dhaka Bangladesh" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=Shakib-Hossain-Builds&label=PROFILE%20VIEWS&color=187A55&style=flat" alt="Profile Views" />
 
 <p>
-  <a href="https://github.com/Shakib-Hossain-Builds">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/shakib-hossain-builds">LinkedIn</a> ·
-  <a href="mailto:mdsakibm3@gmail.com">Email</a>
+  <a href="https://github.com/Shakib-Hossain-Builds">
+    <img src="https://img.shields.io/badge/GITHUB-07533F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/shakib-hossain-builds">
+    <img src="https://img.shields.io/badge/LINKEDIN-187A55?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mdsakibm3@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-D6A64F?style=for-the-badge&logo=gmail&logoColor=292D27" alt="Email" />
+  </a>
 </p>
 
 </div>
@@ -37,19 +37,20 @@ From business operations to software development — combining professional expe
 
 Hello! I'm **Shakib Hossain**, an aspiring software developer from Dhaka, Bangladesh.
 
-My professional journey began in sales, operations, customer service and fieldwork. Today, I'm working towards a career in software development through structured learning, consistent practice and hands-on projects.
+My professional journey began in sales, operations, customer service and fieldwork. Now, I'm transitioning into software development through structured learning, hands-on practice and project building.
 
 I'm currently pursuing the **Cross-Platform Apps Using ASP.NET, Angular, React & AI** scholarship course.
 
-I believe my previous professional experience, combined with technical knowledge, can help me build practical solutions and understand real-world problems from different perspectives.
+I believe that professional experience and technical knowledge can work together to create meaningful software solutions.
 
-- 💻 Learning C#, .NET and ASP.NET
-- 🗄️ Practising Microsoft SQL Server and database development
-- 🌐 Exploring HTML, CSS, JavaScript, React and Angular
-- 🧠 Exploring AI and its applications in software development
+- 💻 Currently learning **C#, .NET and ASP.NET**
+- 🗄️ Practising **Microsoft SQL Server and Database Development**
+- 🌐 Exploring **HTML, CSS, JavaScript, React and Angular**
+- 🧠 Exploring the possibilities of **AI in software development**
 - 🚀 Building practical projects to strengthen my programming skills
-- 🎯 Working towards becoming a professional software developer
-- 📍 Dhaka, Bangladesh
+- 💡 Interested in software engineering, application development and problem-solving
+- 🎯 Long-term goal: Become a professional software engineer
+- 📍 Based in Dhaka, Bangladesh
 
 ---
 
@@ -83,11 +84,12 @@ I believe my previous professional experience, combined with technical knowledge
 - Angular — Learning
 - Responsive Web Design
 
-### Database & Backend
+### Backend & Database
 
 <p>
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/SQL%20SERVER-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
 </p>
 
 - Microsoft SQL Server
@@ -106,9 +108,8 @@ I believe my previous professional experience, combined with technical knowledge
 
 - Visual Studio
 - Visual Studio Code
-- Git
-- GitHub
-- SQL Server Management Studio
+- Git & GitHub
+- Microsoft SQL Server Management Studio
 
 ---
 
@@ -155,7 +156,7 @@ I believe in learning by building. Each project is an opportunity to practise ne
 
 ### 01. Salary Management System
 
-**C# · .NET · OOP · Collections · Generics**
+**Technologies:** C#, .NET, OOP, Collections, Generics
 
 A console-based employee salary management application developed to practise object-oriented programming.
 
@@ -168,13 +169,13 @@ A console-based employee salary management application developed to practise obj
 
 <p>
   <a href="https://github.com/Shakib-Hossain-Builds/SalaryManagementSystem">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-07533F?style=for-the-badge&logo=github&logoColor=white" alt="View Salary Management System" />
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-07533F?style=for-the-badge&logo=github&logoColor=white" alt="Explore Salary Management System" />
   </a>
 </p>
 
 ### 02. Local Delivery Management System
 
-**Microsoft SQL Server · SQL · Database Design**
+**Technologies:** Microsoft SQL Server, SQL, Database Design
 
 A relational database project designed around local delivery operations.
 
@@ -186,13 +187,13 @@ A relational database project designed around local delivery operations.
 
 <p>
   <a href="https://github.com/Shakib-Hossain-Builds/LocalDeliveryManagementSystem">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-07533F?style=for-the-badge&logo=github&logoColor=white" alt="View Local Delivery Management System" />
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-07533F?style=for-the-badge&logo=github&logoColor=white" alt="Explore Local Delivery Management System" />
   </a>
 </p>
 
 ### 03. CodeLearning Portal
 
-**HTML · CSS · JavaScript**
+**Technologies:** HTML, CSS, JavaScript
 
 A beginner-friendly learning portal designed to organise programming lessons and practice activities.
 
@@ -203,13 +204,13 @@ A beginner-friendly learning portal designed to organise programming lessons and
 
 <p>
   <a href="https://github.com/Shakib-Hossain-Builds/CodeLearning-Portal">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-07533F?style=for-the-badge&logo=github&logoColor=white" alt="View CodeLearning Portal" />
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-07533F?style=for-the-badge&logo=github&logoColor=white" alt="Explore CodeLearning Portal" />
   </a>
 </p>
 
 ### 04. FitNest E-Commerce Website
 
-**HTML · CSS · JavaScript**
+**Technologies:** HTML, CSS, JavaScript
 
 A frontend e-commerce website concept developed to practise website structure, styling and user interaction.
 
@@ -220,7 +221,7 @@ A frontend e-commerce website concept developed to practise website structure, s
 
 <p>
   <a href="https://github.com/Shakib-Hossain-Builds/FitNest-E-Commerce-Website">
-    <img src="https://img.shields.io/badge/VIEW%20PROJECT-07533F?style=for-the-badge&logo=github&logoColor=white" alt="View FitNest E-Commerce Website" />
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECT-07533F?style=for-the-badge&logo=github&logoColor=white" alt="Explore FitNest E-Commerce Website" />
   </a>
 </p>
 
@@ -261,9 +262,9 @@ I see my professional background as an advantage in understanding users, communi
 
 ### Professional Training
 
-- **Programme:** IsDB-BISEW IT Scholarship Programme
-- **Institution:** Daffodil International Academy
-- **Course:** Cross-Platform Apps Using ASP.NET, Angular, React & AI
+- IsDB-BISEW IT Scholarship Programme
+- Daffodil International Academy
+- Cross-Platform Apps Using ASP.NET, Angular, React & AI
 
 ---
 
@@ -302,36 +303,15 @@ My long-term goal is to transition into a professional software development care
 
 <div align="center">
 
-  <a href="https://github.com/Shakib-Hossain-Builds">
-    <img
-      height="180"
-      src="https://github-stats-extended.vercel.app/api?username=Shakib-Hossain-Builds&show_icons=true&hide_border=true&title_color=07533F&icon_color=D6A64F&text_color=444444&bg_color=F7F5EF"
-      alt="Shakib's GitHub Statistics"
-    />
-  </a>
+<a href="https://github.com/Shakib-Hossain-Builds">
+  <img src="https://streak-stats.demolab.com?user=Shakib-Hossain-Builds&hide_border=true&background=F7F5EF&ring=187A55&fire=D6A64F&currStreakLabel=07533F&sideLabels=07533F&dates=666666" alt="Shakib's GitHub Contribution Streak" />
+</a>
 
-  <a href="https://github.com/Shakib-Hossain-Builds">
-    <img
-      height="180"
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shakib-Hossain-Builds&layout=compact&hide_border=true&title_color=07533F&text_color=444444&bg_color=F7F5EF"
-      alt="Shakib's Top Languages"
-    />
-  </a>
+<br/>
 
-  <br/>
-
-  <a href="https://github.com/Shakib-Hossain-Builds">
-    <img
-      src="https://streak-stats.demolab.com?user=Shakib-Hossain-Builds&hide_border=true&background=F7F5EF&ring=187A55&fire=D6A64F&currStreakLabel=07533F&sideLabels=07533F&dates=666666"
-      alt="Shakib's GitHub Contribution Streak"
-    />
-  </a>
-
-  <br/>
-
-  <a href="https://github.com/Shakib-Hossain-Builds?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-07533F?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
-  </a>
+<a href="https://github.com/Shakib-Hossain-Builds?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-07533F?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" />
+</a>
 
 </div>
 
@@ -343,30 +323,26 @@ I'm always open to connecting with fellow developers, learners and professionals
 
 <div align="center">
 
-  <a href="https://github.com/Shakib-Hossain-Builds">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/shakib-hossain-builds">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.facebook.com/shopno.hossain.2024/">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="mailto:mdsakibm3@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+<a href="https://github.com/Shakib-Hossain-Builds">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/shakib-hossain-builds">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://www.facebook.com/shopno.hossain.2024/">
+  <img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+</a>
+<a href="mailto:mdsakibm3@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<br/><br/>
+
+**Email:** mdsakibm3@gmail.com
+
+**Location:** Dhaka, Bangladesh
 
 </div>
-
-<p align="center">
-  📧 <strong>Email:</strong> <a href="mailto:mdsakibm3@gmail.com">mdsakibm3@gmail.com</a>
-  <br/>
-  💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shakib-hossain-builds">Shakib Hossain</a>
-  <br/>
-  💻 <strong>GitHub:</strong> <a href="https://github.com/Shakib-Hossain-Builds">Shakib-Hossain-Builds</a>
-  <br/>
-  🌐 <strong>Facebook:</strong> <a href="https://www.facebook.com/shopno.hossain.2024/">Shakib Hossain</a>
-</p>
 
 ---
 
