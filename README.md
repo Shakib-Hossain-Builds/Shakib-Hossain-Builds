@@ -315,15 +315,16 @@ My long-term goal is to transition into a professional software development care
 
 </div>
 
+
 ---
 
 ## 10 / LET'S CONNECT
 
 <div align="center">
 
-### HAVE A PROJECT, AN IDEA OR JUST WANT TO SAY HELLO?
+### LET'S BUILD SOMETHING MEANINGFUL TOGETHER.
 
-I'm always happy to connect with developers, learners and professionals. Let's exchange ideas, share knowledge and grow together.
+I'm always open to connecting with fellow developers, learners and professionals. Feel free to reach out, exchange ideas or explore my work.
 
 <br/>
 
@@ -344,12 +345,12 @@ I'm always happy to connect with developers, learners and professionals. Let's e
 
 <table>
   <tr>
-    <td align="center">
-      <strong>✉️ EMAIL</strong><br/>
-      <a href="mailto:mdsakibm3@gmail.com">mdsakibm3@gmail.com</a>
+    <td align="center" width="50%">
+      <strong>✉️ GET IN TOUCH</strong><br/><br/>
+      mdsakibm3@gmail.com
     </td>
-    <td align="center">
-      <strong>📍 LOCATION</strong><br/>
+    <td align="center" width="50%">
+      <strong>📍 BASED IN</strong><br/><br/>
       Dhaka, Bangladesh
     </td>
   </tr>
@@ -361,16 +362,26 @@ I'm always happy to connect with developers, learners and professionals. Let's e
 
 <div align="center">
 
-<h3>BUSINESS EXPERIENCE. DEVELOPER MINDSET.</h3>
+<h2>BUSINESS EXPERIENCE.</h2>
+<h2>DEVELOPER MINDSET.</h2>
 
-<p><strong>LEARNING &nbsp; · &nbsp; BUILDING &nbsp; · &nbsp; IMPROVING</strong></p>
+<p>
+  <strong>LEARNING</strong>
+  &nbsp; ◆ &nbsp;
+  <strong>BUILDING</strong>
+  &nbsp; ◆ &nbsp;
+  <strong>IMPROVING</strong>
+</p>
 
 <i>Every new skill is another step forward.</i>
 
 <br/><br/>
 
-**THANK YOU FOR VISITING MY PROFILE!**
+<img src="https://img.shields.io/badge/THANK%20YOU%20FOR%20VISITING-07533F?style=for-the-badge" alt="Thank you for visiting my profile" />
 
-⭐ Let's keep learning and building.
+<br/><br/>
+
+⭐ **Let's keep learning and building.**
 
 </div>
+
