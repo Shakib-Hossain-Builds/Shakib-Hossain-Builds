@@ -1,66 +1,73 @@
+
 <div align="center">
 
-  <img src="assets/github-banner.png" width="100%" alt="Shakib Hossain - GitHub Profile Banner" />
+<img src="assets/github-banner.png" width="100%" alt="Shakib Hossain — Business Experience. Developer Mindset." />
 
-  <h1>SHAKIB HOSSAIN</h1>
+# SHAKIB HOSSAIN
 
-  <h3>Business Experience. Developer Mindset.</h3>
+### BUSINESS EXPERIENCE. DEVELOPER MINDSET.
 
-  <p>
-    <strong>Aspiring Software Developer | Scholarship Student | Sales & Operations Professional</strong>
-  </p>
+**Aspiring Software Developer · Scholarship Student · Sales & Operations Professional**
 
-  <p>
-    From business operations to software development — building a new chapter through continuous learning, practical projects and problem-solving.
-  </p>
+From business operations to software development — combining professional experience with a growing passion for technology.
 
-  <p>
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=187A55&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;C%23+%26+.NET+Learner;SQL+Server+%26+Database+Enthusiast;Exploring+React%2C+Angular+%26+AI;Learning+by+Building+Projects" alt="Typing SVG" />
-  </p>
+<p>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=187A55&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;C%23+%26+.NET+Learner;SQL+Server+Enthusiast;Exploring+React%2C+Angular+%26+AI;Learning+by+Building+Projects" alt="Typing SVG" />
+</p>
 
-  <p>📍 Dhaka, Bangladesh</p>
+📍 Dhaka, Bangladesh
 
-  <p>
-    <a href="https://github.com/Shakib-Hossain-Builds">
-      <img src="https://komarev.com/ghpvc/?username=Shakib-Hossain-Builds&label=PROFILE%20VIEWS&color=187A55&style=flat" alt="Profile Views" />
-    </a>
-    <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-07533F?style=flat" alt="Learning and Building" />
-    <img src="https://img.shields.io/badge/LOCATION-DHAKA%2C%20BANGLADESH-D6A64F?style=flat" alt="Location" />
-  </p>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=Shakib-Hossain-Builds&label=PROFILE%20VIEWS&color=187A55&style=flat" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/FOCUS-LEARNING%20%26%20BUILDING-07533F?style=flat" alt="Learning and Building" />
+  <img src="https://img.shields.io/badge/BASED%20IN-DHAKA%2C%20BANGLADESH-D6A64F?style=flat" alt="Dhaka Bangladesh" />
+</p>
+
+<p>
+  <a href="https://github.com/Shakib-Hossain-Builds">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/shakib-hossain-builds">LinkedIn</a> ·
+  <a href="mailto:mdsakibm3@gmail.com">Email</a>
+</p>
 
 </div>
 
 ---
 
-## 01 — About Me
+## 01 / ABOUT ME
 
 Hello! I'm **Shakib Hossain**, an aspiring software developer from Dhaka, Bangladesh.
 
-My professional journey started in sales, operations, customer service and fieldwork. Now, I'm transitioning into software development through structured learning, hands-on practice and project building.
+My professional journey began in sales, operations, customer service and fieldwork. Today, I'm working towards a career in software development through structured learning, consistent practice and hands-on projects.
 
-💻 Currently pursuing the **Cross-Platform Apps Using ASP.NET, Angular, React & AI** scholarship course.
+I'm currently pursuing the **Cross-Platform Apps Using ASP.NET, Angular, React & AI** scholarship course.
 
-🎓 Building my foundation in programming, object-oriented development, databases and modern web technologies.
+I believe my previous professional experience, combined with technical knowledge, can help me build practical solutions and understand real-world problems from different perspectives.
 
-🚀 I believe that professional experience and technical knowledge can work together to create meaningful software solutions.
-
-- 🔭 Currently learning **C#, .NET and ASP.NET**
-- 🗄️ Practising **Microsoft SQL Server and Database Development**
-- 🌐 Exploring **HTML, CSS, JavaScript, React and Angular**
-- 🧠 Exploring the possibilities of **AI in software development**
-- 💡 Interested in software engineering, application development and problem-solving
-- 🎯 Long-term goal: Become a professional software engineer
-- 📍 Based in Dhaka, Bangladesh
+- 💻 Learning C#, .NET and ASP.NET
+- 🗄️ Practising Microsoft SQL Server and database development
+- 🌐 Exploring HTML, CSS, JavaScript, React and Angular
+- 🧠 Exploring AI and its applications in software development
+- 🚀 Building practical projects to strengthen my programming skills
+- 🎯 Working towards becoming a professional software developer
+- 📍 Dhaka, Bangladesh
 
 ---
 
-## 02 — Technical Skills
+## 02 / TECHNICAL SKILLS
 
-### Programming & Development
+### Programming & .NET
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet" alt="C# and .NET" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet" alt="C Sharp and .NET" />
 </p>
+
+- C#
+- .NET
+- ASP.NET / ASP.NET Core
+- Object-Oriented Programming (OOP)
+- Collections and Generics
+- Lambda Expressions
+- Delegates, Func and Action
 
 ### Frontend Development
 
@@ -72,27 +79,23 @@ My professional journey started in sales, operations, customer service and field
 - CSS3
 - JavaScript
 - Bootstrap
-- React (Learning)
-- Angular (Learning)
+- React — Learning
+- Angular — Learning
 - Responsive Web Design
 
-### Backend & Database
+### Database & Backend
 
 <p>
-  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
+  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
 </p>
 
-- C# Programming
-- .NET Development
-- ASP.NET / ASP.NET Core
-- Object-Oriented Programming (OOP)
 - Microsoft SQL Server
 - SQL Querying
-- Database Design & Management
+- Database Design and Management
 - ADO.NET
-- Entity Framework & Entity Framework Core
+- Entity Framework
+- Entity Framework Core
 - Web API Development
 
 ### Development Tools
@@ -103,26 +106,27 @@ My professional journey started in sales, operations, customer service and field
 
 - Visual Studio
 - Visual Studio Code
-- Git & GitHub
-- Microsoft SQL Server Management Studio
+- Git
+- GitHub
+- SQL Server Management Studio
 
 ---
 
-## 03 — My Learning Journey
+## 03 / MY LEARNING JOURNEY
 
-I'm following a structured learning path through the **IsDB-BISEW IT Scholarship Programme**.
+**Scholarship Programme:** IsDB-BISEW IT Scholarship Programme
 
-### Scholarship Course
+**Course:** Cross-Platform Apps Using ASP.NET, Angular, React & AI
 
-**Cross-Platform Apps Using ASP.NET, Angular, React & AI**
+**Training Institution:** Daffodil International Academy
 
 ### Learning Roadmap
 
-| Area | Topics |
+| Area | Technologies / Topics |
 |---|---|
 | Database | MS SQL Server 2016 |
-| Programming | C# 7 & .NET Framework |
-| Web Fundamentals | HTML5, CSS3, JavaScript |
+| Programming | C# 7 & .NET Framework 4.6.1 |
+| Web Fundamentals | HTML5, JavaScript, CSS3 |
 | Data Access | XML, ADO.NET, Reporting |
 | Web Development | ASP.NET MVC 5 |
 | ORM | Entity Framework 6, Code First |
@@ -134,52 +138,61 @@ I'm following a structured learning path through the **IsDB-BISEW IT Scholarship
 | Cross-Platform | .NET MAUI |
 | Additional Learning | React & AI |
 
-### Current Focus
+### Current Learning Priorities
 
-- Strengthening C# fundamentals and OOP
+- Strengthening C# fundamentals and OOP concepts
 - Improving SQL Server query-writing skills
-- Practising database design
-- Building practical applications
-- Developing frontend and backend knowledge
+- Practising relational database design
+- Building console and web applications
+- Improving frontend development skills
+- Understanding modern .NET development
 
 ---
 
-## 04 — Projects & Practical Work
+## 04 / PROJECTS & PRACTICAL WORK
 
-I believe in learning by building. These projects represent my practical journey as a developer.
+I believe in learning by building. Each project is an opportunity to practise new concepts and improve my problem-solving skills.
 
 ### 01. Salary Management System
 
-**Technologies:** C#, .NET, OOP, Collections, Generics
+**C# · .NET · OOP · Collections · Generics**
 
-A console-based employee salary management application designed to practise object-oriented programming.
+A console-based employee salary management application developed to practise object-oriented programming.
 
 - Permanent, Contract and Part-Time employee types
 - Employee management operations
 - Salary calculation
-- Gross salary, tax and net salary
+- Gross salary, 5% tax and net salary
 - Generic Repository Pattern
 - Temporary in-memory employee storage
 
-🔗 [View Repository](https://github.com/Shakib-Hossain-Builds/SalaryManagementSystem)
+<p>
+  <a href="https://github.com/Shakib-Hossain-Builds/SalaryManagementSystem">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-07533F?style=for-the-badge&logo=github&logoColor=white" alt="View Salary Management System" />
+  </a>
+</p>
 
 ### 02. Local Delivery Management System
 
-**Technologies:** Microsoft SQL Server, SQL, Database Design
+**Microsoft SQL Server · SQL · Database Design**
 
-A database design project focused on managing local delivery operations.
+A relational database project designed around local delivery operations.
 
 - Customer and order management
 - Driver and vehicle information
 - Delivery routes
 - Expenses and earnings
-- Relational database design
+- Relational database structure
 
-🔗 [View Repository](https://github.com/Shakib-Hossain-Builds/LocalDeliveryManagementSystem)
+<p>
+  <a href="https://github.com/Shakib-Hossain-Builds/LocalDeliveryManagementSystem">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-07533F?style=for-the-badge&logo=github&logoColor=white" alt="View Local Delivery Management System" />
+  </a>
+</p>
 
 ### 03. CodeLearning Portal
 
-**Technologies:** HTML, CSS, JavaScript
+**HTML · CSS · JavaScript**
 
 A beginner-friendly learning portal designed to organise programming lessons and practice activities.
 
@@ -188,11 +201,15 @@ A beginner-friendly learning portal designed to organise programming lessons and
 - Learning progress tracking
 - Structured learning interface
 
-🔗 [View Repository](https://github.com/Shakib-Hossain-Builds/CodeLearning-Portal)
+<p>
+  <a href="https://github.com/Shakib-Hossain-Builds/CodeLearning-Portal">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-07533F?style=for-the-badge&logo=github&logoColor=white" alt="View CodeLearning Portal" />
+  </a>
+</p>
 
 ### 04. FitNest E-Commerce Website
 
-**Technologies:** HTML, CSS, JavaScript
+**HTML · CSS · JavaScript**
 
 A frontend e-commerce website concept developed to practise website structure, styling and user interaction.
 
@@ -201,13 +218,17 @@ A frontend e-commerce website concept developed to practise website structure, s
 - Frontend design practice
 - JavaScript interaction
 
-🔗 [View Repository](https://github.com/Shakib-Hossain-Builds/FitNest-E-Commerce-Website)
+<p>
+  <a href="https://github.com/Shakib-Hossain-Builds/FitNest-E-Commerce-Website">
+    <img src="https://img.shields.io/badge/VIEW%20PROJECT-07533F?style=for-the-badge&logo=github&logoColor=white" alt="View FitNest E-Commerce Website" />
+  </a>
+</p>
 
 ---
 
-## 05 — Professional Experience
+## 05 / PROFESSIONAL EXPERIENCE
 
-My previous professional experience has helped me develop communication, teamwork, customer service, problem-solving and operational skills.
+My previous professional experience has helped me develop communication, customer service, teamwork, coordination and problem-solving skills.
 
 | Organization | Position | Duration |
 |---|---|---|
@@ -217,7 +238,7 @@ My previous professional experience has helped me develop communication, teamwor
 | Nielsen | Survey Field Worker | 1 Month |
 | Kochikontho High School | Teacher | 2 Months |
 
-### What I Bring From My Professional Background
+### Professional Strengths
 
 - Sales and customer relationship management
 - Operations and coordination
@@ -226,28 +247,29 @@ My previous professional experience has helped me develop communication, teamwor
 - Teamwork and collaboration
 - Adaptability and responsibility
 
-I see this experience as an important part of my journey into software development.
+I see my professional background as an advantage in understanding users, communicating with teams and approaching real-world challenges.
 
 ---
 
-## 06 — Academic Background
+## 06 / ACADEMIC BACKGROUND
 
 | Qualification | Institution | Result |
 |---|---|---|
 | B.A. (Honours) in English Literature | Government Titumir College | CGPA 2.65 / 4.00 |
-| HSC – Humanities | Mohammadpur Government College | GPA 4.00 / 5.00 |
-| SSC – Science | Nabadiganta Adarsha High School | GPA 4.59 / 5.00 |
+| HSC — Humanities | Mohammadpur Government College | GPA 4.00 / 5.00 |
+| SSC — Science | Nabadiganta Adarsha High School | GPA 4.59 / 5.00 |
 
 ### Professional Training
 
-- IsDB-BISEW IT Scholarship Programme
-- Course: Cross-Platform Apps Using ASP.NET, Angular, React & AI
+- **Programme:** IsDB-BISEW IT Scholarship Programme
+- **Institution:** Daffodil International Academy
+- **Course:** Cross-Platform Apps Using ASP.NET, Angular, React & AI
 
 ---
 
-## 07 — Professional Skills
+## 07 / PROFESSIONAL SKILLS
 
-Beyond programming, I value the professional skills that help turn ideas into practical results.
+Beyond programming, I value the skills that help turn ideas into practical results.
 
 - Problem Solving & Logical Thinking
 - Communication & Customer Service
@@ -255,14 +277,14 @@ Beyond programming, I value the professional skills that help turn ideas into pr
 - Sales & Operations
 - Adaptability
 - Time Management
-- Responsibility & Consistency
+- Responsibility
 - Continuous Learning
 
 ---
 
-## 08 — Career Goals
+## 08 / CAREER GOALS
 
-My goal is to transition into a professional software development career and grow through continuous learning and real-world experience.
+My long-term goal is to transition into a professional software development career and grow through continuous learning and practical experience.
 
 - Strengthen C# and .NET programming fundamentals.
 - Develop strong SQL Server and database skills.
@@ -270,70 +292,92 @@ My goal is to transition into a professional software development career and gro
 - Learn frontend frameworks such as React and Angular.
 - Explore AI-powered software solutions.
 - Improve software design and problem-solving skills.
-- Build meaningful, practical projects.
+- Build meaningful real-world applications.
 - Contribute to collaborative and open-source projects.
 - Grow into a capable Full Stack / Software Developer.
 
 ---
 
-## 09 — GitHub Statistics
+## 09 / GITHUB STATISTICS
 
 <div align="center">
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Shakib-Hossain-Builds&show_icons=true&hide_border=true&title_color=07533F&icon_color=D6A64F&text_color=444444&bg_color=F7F5EF" alt="Shakib's GitHub Stats" />
+  <a href="https://github.com/Shakib-Hossain-Builds">
+    <img
+      height="180"
+      src="https://github-stats-extended.vercel.app/api?username=Shakib-Hossain-Builds&show_icons=true&hide_border=true&title_color=07533F&icon_color=D6A64F&text_color=444444&bg_color=F7F5EF"
+      alt="Shakib's GitHub Statistics"
+    />
+  </a>
 
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shakib-Hossain-Builds&layout=compact&hide_border=true&title_color=07533F&text_color=444444&bg_color=F7F5EF" alt="Top Languages" />
+  <a href="https://github.com/Shakib-Hossain-Builds">
+    <img
+      height="180"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shakib-Hossain-Builds&layout=compact&hide_border=true&title_color=07533F&text_color=444444&bg_color=F7F5EF"
+      alt="Shakib's Top Languages"
+    />
+  </a>
 
   <br/>
 
-  <img src="https://streak-stats.demolab.com?user=Shakib-Hossain-Builds&hide_border=true&background=F7F5EF&ring=187A55&fire=D6A64F&currStreakLabel=07533F&sideLabels=07533F&dates=666666" alt="GitHub Contribution Streak" />
+  <a href="https://github.com/Shakib-Hossain-Builds">
+    <img
+      src="https://streak-stats.demolab.com?user=Shakib-Hossain-Builds&hide_border=true&background=F7F5EF&ring=187A55&fire=D6A64F&currStreakLabel=07533F&sideLabels=07533F&dates=666666"
+      alt="Shakib's GitHub Contribution Streak"
+    />
+  </a>
+
+  <br/>
+
+  <a href="https://github.com/Shakib-Hossain-Builds?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-07533F?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories" />
+  </a>
 
 </div>
 
 ---
 
-## 10 — Connect With Me
+## 10 / CONNECT WITH ME
 
 I'm always open to connecting with fellow developers, learners and professionals.
 
-<div align="left">
+<div align="center">
 
   <a href="https://github.com/Shakib-Hossain-Builds">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-
   <a href="https://www.linkedin.com/in/shakib-hossain-builds">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-
   <a href="https://www.facebook.com/shopno.hossain.2024/">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
-
   <a href="mailto:mdsakibm3@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 
 </div>
 
-📧 **Email:** [mdsakibm3@gmail.com](mailto:mdsakibm3@gmail.com)
-
-💼 **LinkedIn:** [Shakib Hossain](https://www.linkedin.com/in/shakib-hossain-builds)
-
-💻 **GitHub:** [Shakib-Hossain-Builds](https://github.com/Shakib-Hossain-Builds)
-
-🌐 **Facebook:** [Shakib Hossain](https://www.facebook.com/shopno.hossain.2024/)
+<p align="center">
+  📧 <strong>Email:</strong> <a href="mailto:mdsakibm3@gmail.com">mdsakibm3@gmail.com</a>
+  <br/>
+  💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shakib-hossain-builds">Shakib Hossain</a>
+  <br/>
+  💻 <strong>GitHub:</strong> <a href="https://github.com/Shakib-Hossain-Builds">Shakib-Hossain-Builds</a>
+  <br/>
+  🌐 <strong>Facebook:</strong> <a href="https://www.facebook.com/shopno.hossain.2024/">Shakib Hossain</a>
+</p>
 
 ---
 
 <div align="center">
 
-  <h3>BUSINESS EXPERIENCE. DEVELOPER MINDSET.</h3>
+### BUSINESS EXPERIENCE. DEVELOPER MINDSET.
 
-  <p><strong>Learning • Building • Improving</strong></p>
+**LEARNING · BUILDING · IMPROVING**
 
-  <i>Every new skill is another step forward.</i>
+*Every new skill is another step forward.*
 
-  <p>Thanks for visiting my GitHub profile! ⭐</p>
+Thanks for visiting my GitHub profile! ⭐
 
 </div>
