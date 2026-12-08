@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="112" viewBox="0 0 1000 112">
+<rect width="1000" height="112" rx="14" fill="#F4F0DF"/>
+<path d="M0 0h18v112H0z" fill="#07533F"/>
+<path d="M18 0h5v112h-5z" fill="#D98B24"/>
+<circle cx="72" cy="56" r="27" fill="#07533F"/>
+<text x="72" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#FFF8E7">04</text>
+<text x="122" y="52" font-family="Georgia,serif" font-size="29" font-weight="700" letter-spacing="1.1" fill="#123B31">GITHUB ACTIVITY</text>
+<text x="124" y="80" font-family="Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="2.1" fill="#187A55">PROGRESS, ONE COMMIT AT A TIME</text>
+<path d="M850 78h92" stroke="#D98B24" stroke-width="4" stroke-linecap="round"/>
+<path d="M917 34l11 11-11 11-11-11z" fill="#187A55"/>
+</svg>
