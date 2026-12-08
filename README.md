@@ -1,24 +1,34 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="assets/github-banner.png" width="100%" alt="Shakib Hossain - GitHub Profile Banner" />
+  <img src="assets/github-banner.png" width="100%" alt="Shakib Hossain - GitHub Profile Banner" />
 
-# SHAKIB HOSSAIN
+  <h1>SHAKIB HOSSAIN</h1>
 
-### Business Experience. Developer Mindset.
+  <h3>Business Experience. Developer Mindset.</h3>
 
-**Aspiring Software Developer | Scholarship Student | Sales & Operations Professional**
+  <p>
+    <strong>Aspiring Software Developer | Scholarship Student | Sales & Operations Professional</strong>
+  </p>
 
-From business operations to software development — building a new chapter through continuous learning, practical projects and problem-solving.
+  <p>
+    From business operations to software development — building a new chapter through continuous learning, practical projects and problem-solving.
+  </p>
 
-\<p>
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=187A55&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;C%23+%26+.NET+Learner;SQL+Server+%26+Database+Enthusiast;Exploring+React%2C+Angular+%26+AI;Learning+by+Building+Projects](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=187A55\&center=true\&vCenter=true\&width=650\&lines=Aspiring+Software+Developer;C%23+%26+.NET+Learner;SQL+Server+%26+Database+Enthusiast;Exploring+React%2C+Angular+%26+AI;Learning+by+Building+Projects)" alt="Typing SVG" />
-\</p>
+  <p>
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=187A55&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;C%23+%26+.NET+Learner;SQL+Server+%26+Database+Enthusiast;Exploring+React%2C+Angular+%26+AI;Learning+by+Building+Projects" alt="Typing SVG" />
+  </p>
 
-📍 Dhaka, Bangladesh
+  <p>📍 Dhaka, Bangladesh</p>
 
-\<p>   \<a href="[https://github.com/Shakib-Hossain-Builds](https://github.com/Shakib-Hossain-Builds)">     \<img src="[https://komarev.com/ghpvc/?username=Shakib-Hossain-Builds&label=PROFILE%20VIEWS&color=187A55&style=flat](https://komarev.com/ghpvc/?username=Shakib-Hossain-Builds\&label=PROFILE%20VIEWS\&color=187A55\&style=flat)" alt="Profile Views" />   \</a>   \<img src="[https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-07533F?style=flat](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-07533F?style=flat)" alt="Learning and Building" />   \<img src="[https://img.shields.io/badge/LOCATION-DHAKA%2C%20BANGLADESH-D6A64F?style=flat](https://img.shields.io/badge/LOCATION-DHAKA%2C%20BANGLADESH-D6A64F?style=flat)" alt="Location" /> \</p>
+  <p>
+    <a href="https://github.com/Shakib-Hossain-Builds">
+      <img src="https://komarev.com/ghpvc/?username=Shakib-Hossain-Builds&label=PROFILE%20VIEWS&color=187A55&style=flat" alt="Profile Views" />
+    </a>
+    <img src="https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-07533F?style=flat" alt="Learning and Building" />
+    <img src="https://img.shields.io/badge/LOCATION-DHAKA%2C%20BANGLADESH-D6A64F?style=flat" alt="Location" />
+  </p>
 
-\</div>
+</div>
 
 ---
 
@@ -48,15 +58,31 @@ My professional journey started in sales, operations, customer service and field
 
 ### Programming & Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=cs,dotnet,html,css,js,react,angular](https://skillicons.dev/icons?i=cs,dotnet,html,css,js,react,angular)" alt="Technology Skills" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet" alt="C# and .NET" />
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,angular" alt="Frontend Technologies" />
+</p>
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- React (Learning)
+- Angular (Learning)
+- Responsive Web Design
 
 ### Backend & Database
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=dotnet](https://skillicons.dev/icons?i=dotnet)" alt=".NET" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp" />
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
+</p>
 
 - C# Programming
 - .NET Development
@@ -69,25 +95,11 @@ My professional journey started in sales, operations, customer service and field
 - Entity Framework & Entity Framework Core
 - Web API Development
 
-### Frontend Development
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,bootstrap,react,angular](https://skillicons.dev/icons?i=html,css,js,bootstrap,react,angular)" alt="Frontend Technologies" />
-\</p>
-
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap
-- React (Learning)
-- Angular (Learning)
-- Responsive Web Design
-
 ### Development Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=visualstudio,vscode,git,github](https://skillicons.dev/icons?i=visualstudio,vscode,git,github)" alt="Development Tools" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=visualstudio,vscode,git,github" alt="Development Tools" />
+</p>
 
 - Visual Studio
 - Visual Studio Code
@@ -100,29 +112,29 @@ My professional journey started in sales, operations, customer service and field
 
 I'm following a structured learning path through the **IsDB-BISEW IT Scholarship Programme**.
 
-**Scholarship Course:**
+### Scholarship Course
 
-Cross-Platform Apps Using ASP.NET, Angular, React & AI
+**Cross-Platform Apps Using ASP.NET, Angular, React & AI**
 
-**Learning roadmap:**
+### Learning Roadmap
 
-| Area                | Topics                         |
-| ------------------- | ------------------------------ |
-| Database            | MS SQL Server 2016             |
-| Programming         | C# 7 & .NET Framework          |
-| Web Fundamentals    | HTML5, CSS3, JavaScript        |
-| Data Access         | XML, ADO.NET, Reporting        |
-| Web Development     | ASP.NET MVC 5                  |
-| ORM                 | Entity Framework 6, Code First |
-| Modern .NET         | ASP.NET Core                   |
-| ORM                 | Entity Framework Core          |
-| Backend             | Web APIs, Azure & Web Services |
-| Frontend            | Angular                        |
-| UI Development      | Blazor                         |
-| Cross-Platform      | .NET MAUI                      |
-| Additional Learning | React & AI                     |
+| Area | Topics |
+|---|---|
+| Database | MS SQL Server 2016 |
+| Programming | C# 7 & .NET Framework |
+| Web Fundamentals | HTML5, CSS3, JavaScript |
+| Data Access | XML, ADO.NET, Reporting |
+| Web Development | ASP.NET MVC 5 |
+| ORM | Entity Framework 6, Code First |
+| Modern .NET | ASP.NET Core |
+| ORM | Entity Framework Core |
+| Backend | Web APIs, Azure & Web Services |
+| Frontend | Angular |
+| UI Development | Blazor |
+| Cross-Platform | .NET MAUI |
+| Additional Learning | React & AI |
 
-**Current focus:**
+### Current Focus
 
 - Strengthening C# fundamentals and OOP
 - Improving SQL Server query-writing skills
@@ -197,15 +209,15 @@ A frontend e-commerce website concept developed to practise website structure, s
 
 My previous professional experience has helped me develop communication, teamwork, customer service, problem-solving and operational skills.
 
-| Organization                    | Position            | Duration  |
-| ------------------------------- | ------------------- | --------- |
-| Paket360                        | Sales Executive     | 3.5 Years |
-| Pathao                          | Associate           | 8 Months  |
-| Bangladesh Bureau of Statistics | Survey Field Worker | 1 Month   |
-| Nielsen                         | Survey Field Worker | 1 Month   |
-| Kochikontho High School         | Teacher             | 2 Months  |
+| Organization | Position | Duration |
+|---|---|---|
+| Paket360 | Sales Executive | 3.5 Years |
+| Pathao | Associate | 8 Months |
+| Bangladesh Bureau of Statistics | Survey Field Worker | 1 Month |
+| Nielsen | Survey Field Worker | 1 Month |
+| Kochikontho High School | Teacher | 2 Months |
 
-**What I bring from my professional background:**
+### What I Bring From My Professional Background
 
 - Sales and customer relationship management
 - Operations and coordination
@@ -220,13 +232,13 @@ I see this experience as an important part of my journey into software developme
 
 ## 06 — Academic Background
 
-| Qualification                        | Institution                     | Result           |
-| ------------------------------------ | ------------------------------- | ---------------- |
-| B.A. (Honours) in English Literature | Government Titumir College      | CGPA 2.65 / 4.00 |
-| HSC – Humanities                     | Mohammadpur Government College  | GPA 4.00 / 5.00  |
-| SSC – Science                        | Nabadiganta Adarsha High School | GPA 4.59 / 5.00  |
+| Qualification | Institution | Result |
+|---|---|---|
+| B.A. (Honours) in English Literature | Government Titumir College | CGPA 2.65 / 4.00 |
+| HSC – Humanities | Mohammadpur Government College | GPA 4.00 / 5.00 |
+| SSC – Science | Nabadiganta Adarsha High School | GPA 4.59 / 5.00 |
 
-**Professional Training**
+### Professional Training
 
 - IsDB-BISEW IT Scholarship Programme
 - Course: Cross-Platform Apps Using ASP.NET, Angular, React & AI
@@ -266,17 +278,17 @@ My goal is to transition into a professional software development career and gro
 
 ## 09 — GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=Shakib-Hossain-Builds&show_icons=true&hide_border=true&title_color=07533F&icon_color=D6A64F&text_color=444444&bg_color=F7F5EF](https://github-readme-stats.vercel.app/api?username=Shakib-Hossain-Builds\&show_icons=true\&hide_border=true\&title_color=07533F\&icon_color=D6A64F\&text_color=444444\&bg_color=F7F5EF)" alt="Shakib's GitHub Stats" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Shakib-Hossain-Builds&show_icons=true&hide_border=true&title_color=07533F&icon_color=D6A64F&text_color=444444&bg_color=F7F5EF" alt="Shakib's GitHub Stats" />
 
-\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Shakib-Hossain-Builds&layout=compact&hide_border=true&title_color=07533F&text_color=444444&bg_color=F7F5EF](https://github-readme-stats.vercel.app/api/top-langs/?username=Shakib-Hossain-Builds\&layout=compact\&hide_border=true\&title_color=07533F\&text_color=444444\&bg_color=F7F5EF)" alt="Top Languages" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shakib-Hossain-Builds&layout=compact&hide_border=true&title_color=07533F&text_color=444444&bg_color=F7F5EF" alt="Top Languages" />
 
-\<br/>
+  <br/>
 
-\<img src="[https://streak-stats.demolab.com?user=Shakib-Hossain-Builds&hide_border=true&background=F7F5EF&ring=187A55&fire=D6A64F&currStreakLabel=07533F&sideLabels=07533F&dates=666666](https://streak-stats.demolab.com?user=Shakib-Hossain-Builds\&hide_border=true\&background=F7F5EF\&ring=187A55\&fire=D6A64F\&currStreakLabel=07533F\&sideLabels=07533F\&dates=666666)" alt="GitHub Contribution Streak" />
+  <img src="https://streak-stats.demolab.com?user=Shakib-Hossain-Builds&hide_border=true&background=F7F5EF&ring=187A55&fire=D6A64F&currStreakLabel=07533F&sideLabels=07533F&dates=666666" alt="GitHub Contribution Streak" />
 
-\</div>
+</div>
 
 ---
 
@@ -284,9 +296,27 @@ My goal is to transition into a professional software development career and gro
 
 I'm always open to connecting with fellow developers, learners and professionals.
 
-\<p>   \<a href="[https://github.com/Shakib-Hossain-Builds](https://github.com/Shakib-Hossain-Builds)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/shakib-hossain-builds](https://www.linkedin.com/in/shakib-hossain-builds)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://www.facebook.com/shopno.hossain.2024/](https://www.facebook.com/shopno.hossain.2024/)">     \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" alt="Facebook" />   \</a>   \<a href="mailto\:mdsakibm3\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a> \</p>
+<div align="left">
 
-📧 **Email:** [mdsakibm3@gmail.com](mailto\:mdsakibm3@gmail.com)
+  <a href="https://github.com/Shakib-Hossain-Builds">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/shakib-hossain-builds">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <a href="https://www.facebook.com/shopno.hossain.2024/">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+
+  <a href="mailto:mdsakibm3@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+
+</div>
+
+📧 **Email:** [mdsakibm3@gmail.com](mailto:mdsakibm3@gmail.com)
 
 💼 **LinkedIn:** [Shakib Hossain](https://www.linkedin.com/in/shakib-hossain-builds)
 
@@ -296,14 +326,14 @@ I'm always open to connecting with fellow developers, learners and professionals
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### BUSINESS EXPERIENCE. DEVELOPER MINDSET.
+  <h3>BUSINESS EXPERIENCE. DEVELOPER MINDSET.</h3>
 
-**Learning • Building • Improving**
+  <p><strong>Learning • Building • Improving</strong></p>
 
-*Every new skill is another step forward.*
+  <i>Every new skill is another step forward.</i>
 
-Thanks for visiting my GitHub profile! ⭐
+  <p>Thanks for visiting my GitHub profile! ⭐</p>
 
-\</div>
+</div>
