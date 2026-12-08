@@ -1,137 +1,135 @@
+
 <div align="center">
 
 <img src="assets/github-banner.png" width="100%" alt="Shakib Hossain — From Business Operations to Building Software">
 
 <br>
 
-**ASPIRING SOFTWARE DEVELOPER · SCHOLARSHIP STUDENT · LIFELONG LEARNER**
+**THE PEOPLE SIDE OF BUSINESS. THE PROBLEM-SOLVING SIDE OF TECHNOLOGY.**
 
 # Shakib Hossain
 
-### Turning curiosity into capability — one project at a time.
+*Building my next chapter, one practical project at a time.*
 
-From sales and operations to software development. I’m bringing a people-first mindset, practical problem-solving, and a commitment to learning by building.
-
-[LinkedIn](https://www.linkedin.com/in/shakib-hossain-builds) · [Email](mailto:mdsakibm3@gmail.com) · [GitHub](https://github.com/Shakib-Hossain-Builds)
+[LinkedIn](https://www.linkedin.com/in/shakib-hossain-builds) &nbsp;·&nbsp;
+[Email](mailto:mdsakibm3@gmail.com) &nbsp;·&nbsp;
+[Explore my work](https://github.com/Shakib-Hossain-Builds?tab=repositories)
 
 </div>
 
 ---
 
-<img src="assets/story.svg" width="100%" alt="01 The Story">
+## A different route into tech
 
-I didn’t begin in a software engineering role. My professional journey started in sales, operations, customer service, and fieldwork. Those experiences taught me to listen carefully, understand real needs, communicate clearly, and take ownership.
+My professional life began outside software.
 
-Today, I’m bringing those strengths into technology.
+Working across **sales, operations, customer service and fieldwork** taught me how to understand people, communicate clearly, handle real-world problems and stay accountable. Those lessons still shape the way I approach technology.
 
-I’m pursuing a scholarship program in **Cross-Platform Application Development using ASP.NET, Angular, React & AI**. I’m building my foundations through structured study and hands-on projects, with a long-term goal of becoming a professional software developer.
+Now I’m making a deliberate career transition into software development through a scholarship programme in **Cross-Platform Application Development using ASP.NET, Angular, React & AI**.
 
-> **My approach:** Understand the problem. Learn the tools. Build a solution. Improve it.
+I’m not presenting myself as an experienced software engineer. I’m an early-career developer building solid fundamentals, learning by doing, and documenting the progress through practical projects.
+
+> **What I bring:** professional experience with people and processes — and the curiosity to turn problems into working solutions.
 
 ---
 
-<img src="assets/learning.svg" width="100%" alt="02 What I'm Learning">
+## What I'm working with
+
+I’m currently developing my skills across the following areas:
+
+| Focus | Technologies |
+|---|---|
+| Programming | C# · JavaScript |
+| .NET development | .NET · ASP.NET Core |
+| Databases | Microsoft SQL Server |
+| Frontend | HTML · CSS · JavaScript |
+| Frameworks in my learning path | React · Angular |
+| Everyday tools | Visual Studio · VS Code · Git · GitHub |
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,react,angular,git,github,visualstudio" alt="C#, .NET, HTML, CSS, JavaScript, React, Angular, Git, GitHub and Visual Studio">
+<img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,react,angular,sqlserver,git,github,visualstudio,vscode" alt="Technologies I am learning and using">
 
 </div>
 
-| Area | Currently exploring |
-|---|---|
-| Programming | C# and object-oriented programming |
-| Backend | .NET and ASP.NET Core |
-| Database | Microsoft SQL Server |
-| Frontend | HTML, CSS and JavaScript |
-| Frameworks | React and Angular |
-| Tools | Visual Studio, VS Code, Git and GitHub |
-
 ---
 
-<img src="assets/projects.svg" width="100%" alt="03 Selected Projects">
+## Projects & practice
+
+These repositories represent different parts of my learning journey — from object-oriented programming and database design to frontend projects.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**01 — Salary Management System**
+### Salary Management System
 
-`C#` `OOP` `Console App`
+`C#` `OOP` `Console Application`
 
-An employee and salary management project built to practise object-oriented programming.
+A menu-driven application for managing employee records and calculating salaries. Built to practise object-oriented programming and the Generic Repository Pattern.
 
-- Permanent, Contract and Part-Time employees
-- Add, view, search, update and delete
-- Salary calculation and tax deduction
-- Abstraction, encapsulation, inheritance and polymorphism
+**What it covers**
+- Permanent, Contract and Part-Time employee categories
+- Employee record management
+- Salary calculation
+- OOP principles and repository pattern
 
-[View repository](https://github.com/Shakib-Hossain-Builds/SalaryManagementSystem)
+[View repository →](https://github.com/Shakib-Hossain-Builds/SalaryManagementSystem)
 
 </td>
 <td width="50%" valign="top">
 
-**02 — Local Delivery Management System**
+### Local Delivery Management System
 
-`SQL Server` `Database Design`
+`Microsoft SQL Server` `Database Design`
 
-A database project modelling the workflow of a local delivery service.
+A database-design project focused on the information a local delivery operation needs to manage.
 
-- Customers, orders and deliveries
-- Drivers, vehicles and routes
-- Operational expenses and earnings
+**What it covers**
+- Customers and delivery orders
+- Delivery personnel
+- Payments and delivery status
+- Data accuracy and operational records
 
-[View repository](https://github.com/Shakib-Hossain-Builds/LocalDeliveryManagementSystem)
+[View repository →](https://github.com/Shakib-Hossain-Builds/LocalDeliveryManagementSystem)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**03 — FitNest E-Commerce Website**
+### CodeLearning Portal
 
 `HTML` `CSS` `JavaScript`
 
-A web project exploring an e-commerce experience and product presentation.
+A simple learning space for HTML, CSS and JavaScript, designed around topic-based learning, regular practice and progress tracking.
 
-[View repository](https://github.com/Shakib-Hossain-Builds/FitNest-E-Commerce-Website)
+[View repository →](https://github.com/Shakib-Hossain-Builds/CodeLearning-Portal)
 
 </td>
 <td width="50%" valign="top">
 
-**04 — MyLearningPortal**
+### FitNest — E-Commerce Website
 
 `HTML` `CSS` `JavaScript`
 
-A personal learning portal concept for organising lessons and tracking study progress.
+A frontend e-commerce concept and one of my practical website-building projects.
 
-[Explore my repositories](https://github.com/Shakib-Hossain-Builds?tab=repositories)
+[View repository →](https://github.com/Shakib-Hossain-Builds/FitNest-E-Commerce-Website)
 
 </td>
 </tr>
 </table>
 
----
-
-<img src="assets/activity.svg" width="100%" alt="04 GitHub Activity">
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shakib-Hossain-Builds&show_icons=true&hide_border=true&bg_color=F4F0DF&title_color=07533F&text_color=243B32&icon_color=D98B24" alt="GitHub statistics">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shakib-Hossain-Builds&layout=compact&hide_border=true&bg_color=E7EFE5&title_color=07533F&text_color=243B32" alt="Top languages">
-
-<br>
-
-<img src="https://streak-stats.demolab.com?user=Shakib-Hossain-Builds&hide_border=true&background=F4F0DF&ring=187A55&fire=D98B24&currStreakLabel=07533F&sideLabels=07533F&currStreakNum=123B31&sideNums=123B31&dates=52675D" width="90%" alt="GitHub contribution streak">
-
-</div>
+**More experiments and coursework:** [Browse all public repositories](https://github.com/Shakib-Hossain-Builds?tab=repositories).
 
 ---
 
-<img src="assets/experience.svg" width="100%" alt="05 Beyond the Code">
+## Before code, there was people-work
 
-| Organization | Role | Duration |
+My previous roles gave me a practical understanding of customers, teams, communication and day-to-day operations.
+
+| Organisation | Role | Duration |
 |---|---|---:|
 | Paket360 | Sales Executive | 3.5 years |
 | Pathao | Associate | 8 months |
@@ -139,42 +137,39 @@ A personal learning portal concept for organising lessons and tracking study pro
 | Nielsen | Survey Field Worker | 1 month |
 | Kochikontho High School | Teacher | 2 months |
 
-These roles helped me develop communication, customer service, teamwork, adaptability, and professional responsibility — skills I bring into learning and building software.
+I carry those experiences into software development: ask better questions, understand the user, communicate with care, and take responsibility for the work.
 
 ---
 
-<img src="assets/education.svg" width="100%" alt="06 Education">
+## Education
 
-- **B.A. (Honours) in English Literature** — Government Titumir College  
+- **Honours in English Literature** — Government Titumir College  
   CGPA: 2.65 / 4.00
-- **HSC** — Mohammadpur Government College  
+- **Higher Secondary Certificate** — Mohammadpur Government College  
   GPA: 4.00 / 5.00
-- **SSC** — Nabadiganta Adarsha High School  
+- **Secondary School Certificate** — Nabadiganta Adarsha High School  
   GPA: 4.59 / 5.00
 
 ---
 
-<img src="assets/next.svg" width="100%" alt="07 What's Next">
+## The next stretch
 
-- Strengthen C# fundamentals and object-oriented programming.
-- Become more confident with Microsoft SQL Server.
-- Learn ASP.NET Core and Entity Framework Core.
-- Build and document practical applications.
-- Grow my frontend skills with React and Angular.
-- Understand APIs, deployment, and real-world development workflows.
+My current priorities are to strengthen C# and OOP, become more confident with Microsoft SQL Server, and progress into ASP.NET Core, Entity Framework Core, APIs, React and Angular.
+
+I want to grow through **finished, understandable projects** — not just a long list of technologies.
 
 ---
 
 <div align="center">
 
-### LET'S CONNECT
+### Find me around the web
 
-[![Email](https://img.shields.io/badge/Email-Contact-D98B24?style=for-the-badge&logo=gmail&logoColor=172D26)](mailto:mdsakibm3@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-07533F?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shakib-hossain-builds)
-[![Facebook](https://img.shields.io/badge/Facebook-Follow-187A55?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/shopno.hossain.2024/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-07533F?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shakib-hossain-builds)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-D98B24?style=flat-square&logo=gmail&logoColor=172D26)](mailto:mdsakibm3@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20my%20work-123B31?style=flat-square&logo=github&logoColor=white)](https://github.com/Shakib-Hossain-Builds)
 
-**LEARN. BUILD. IMPROVE. REPEAT.**
+**Learn with intention. Build with care. Improve with every iteration.**
 
-*Still learning. Still building. Always moving forward.*
+<sub>This profile is a work in progress — just like the developer behind it.</sub>
 
 </div>
