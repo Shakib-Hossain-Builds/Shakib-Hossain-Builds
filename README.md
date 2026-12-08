@@ -317,30 +317,43 @@ My long-term goal is to transition into a professional software development care
 
 ---
 
-## 10 / CONNECT WITH ME
-
-I'm always open to connecting with fellow developers, learners and professionals.
+## 10 / LET'S CONNECT
 
 <div align="center">
 
+### HAVE A PROJECT, AN IDEA OR JUST WANT TO SAY HELLO?
+
+I'm always happy to connect with developers, learners and professionals. Let's exchange ideas, share knowledge and grow together.
+
+<br/>
+
 <a href="https://github.com/Shakib-Hossain-Builds">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GITHUB-07533F?style=for-the-badge&logo=github&logoColor=white" alt="Visit GitHub" />
 </a>
 <a href="https://www.linkedin.com/in/shakib-hossain-builds">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LINKEDIN-187A55?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
 </a>
 <a href="https://www.facebook.com/shopno.hossain.2024/">
-  <img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  <img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Visit Facebook" />
 </a>
 <a href="mailto:mdsakibm3@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/EMAIL-D6A64F?style=for-the-badge&logo=gmail&logoColor=292D27" alt="Send Email" />
 </a>
 
 <br/><br/>
 
-**Email:** mdsakibm3@gmail.com
-
-**Location:** Dhaka, Bangladesh
+<table>
+  <tr>
+    <td align="center">
+      <strong>✉️ EMAIL</strong><br/>
+      <a href="mailto:mdsakibm3@gmail.com">mdsakibm3@gmail.com</a>
+    </td>
+    <td align="center">
+      <strong>📍 LOCATION</strong><br/>
+      Dhaka, Bangladesh
+    </td>
+  </tr>
+</table>
 
 </div>
 
@@ -348,12 +361,16 @@ I'm always open to connecting with fellow developers, learners and professionals
 
 <div align="center">
 
-### BUSINESS EXPERIENCE. DEVELOPER MINDSET.
+<h3>BUSINESS EXPERIENCE. DEVELOPER MINDSET.</h3>
 
-**LEARNING · BUILDING · IMPROVING**
+<p><strong>LEARNING &nbsp; · &nbsp; BUILDING &nbsp; · &nbsp; IMPROVING</strong></p>
 
-*Every new skill is another step forward.*
+<i>Every new skill is another step forward.</i>
 
-Thanks for visiting my GitHub profile! ⭐
+<br/><br/>
+
+**THANK YOU FOR VISITING MY PROFILE!**
+
+⭐ Let's keep learning and building.
 
 </div>
