@@ -307,7 +307,7 @@ My long-term goal is to transition into a professional software development care
   <img src="https://streak-stats.demolab.com?user=Shakib-Hossain-Builds&hide_border=true&background=F7F5EF&ring=187A55&fire=D6A64F&currStreakLabel=07533F&sideLabels=07533F&dates=666666" alt="Shakib's GitHub Contribution Streak" />
 </a>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Shakib-Hossain-Builds?tab=repositories">
   <img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-07533F?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories" />
@@ -315,16 +315,15 @@ My long-term goal is to transition into a professional software development care
 
 </div>
 
-
 ---
 
 ## 10 / LET'S CONNECT
 
 <div align="center">
 
-### LET'S BUILD SOMETHING MEANINGFUL TOGETHER.
+### GOOD CONNECTIONS START WITH A CONVERSATION.
 
-I'm always open to connecting with fellow developers, learners and professionals. Feel free to reach out, exchange ideas or explore my work.
+I'm always open to connecting with fellow developers, learners and professionals. Whether it's sharing ideas, discussing technology or exploring opportunities, feel free to reach out.
 
 <br/>
 
@@ -337,8 +336,11 @@ I'm always open to connecting with fellow developers, learners and professionals
 <a href="https://www.facebook.com/shopno.hossain.2024/">
   <img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Visit Facebook" />
 </a>
+
+<br/><br/>
+
 <a href="mailto:mdsakibm3@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-D6A64F?style=for-the-badge&logo=gmail&logoColor=292D27" alt="Send Email" />
+  <img src="https://img.shields.io/badge/✉%20CONTACT%20ME-D6A64F?style=for-the-badge&logoColor=292D27" alt="Send Shakib an Email" />
 </a>
 
 <br/><br/>
@@ -346,12 +348,16 @@ I'm always open to connecting with fellow developers, learners and professionals
 <table>
   <tr>
     <td align="center" width="50%">
-      <strong>✉️ GET IN TOUCH</strong><br/><br/>
-      mdsakibm3@gmail.com
+      <sub>✉️ EMAIL</sub>
+      <br/><br/>
+      <a href="mailto:mdsakibm3@gmail.com">
+        <img src="https://img.shields.io/badge/mdsakibm3%40gmail.com-07533F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Shakib" />
+      </a>
     </td>
     <td align="center" width="50%">
-      <strong>📍 BASED IN</strong><br/><br/>
-      Dhaka, Bangladesh
+      <sub>📍 LOCATION</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/DHAKA%2C%20BANGLADESH-D6A64F?style=for-the-badge&logoColor=292D27" alt="Dhaka, Bangladesh" />
     </td>
   </tr>
 </table>
@@ -362,26 +368,21 @@ I'm always open to connecting with fellow developers, learners and professionals
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/LEARNING-07533F?style=flat-square" alt="Learning" />
+<img src="https://img.shields.io/badge/BUILDING-187A55?style=flat-square" alt="Building" />
+<img src="https://img.shields.io/badge/IMPROVING-D6A64F?style=flat-square" alt="Improving" />
+
+<br/><br/>
+
 <h2>BUSINESS EXPERIENCE.</h2>
 <h2>DEVELOPER MINDSET.</h2>
-
-<p>
-  <strong>LEARNING</strong>
-  &nbsp; ◆ &nbsp;
-  <strong>BUILDING</strong>
-  &nbsp; ◆ &nbsp;
-  <strong>IMPROVING</strong>
-</p>
 
 <i>Every new skill is another step forward.</i>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/THANK%20YOU%20FOR%20VISITING-07533F?style=for-the-badge" alt="Thank you for visiting my profile" />
+**THANK YOU FOR VISITING MY PROFILE.**
 
-<br/><br/>
-
-⭐ **Let's keep learning and building.**
+⭐ Let's keep learning and building.
 
 </div>
-
